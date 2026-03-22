@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: SimpleSeleniumTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.005 s <<< FAILURE! -- in SimpleSeleniumTest
+SimpleSeleniumTest.testGoogleTitle -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The declared package "com.example" does not match the expected package ""
+
+	at SimpleSeleniumTest.<init>(SimpleSeleniumTest.java:1)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+	at java.base/java.util.Optional.orElseGet(Optional.java:369)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+

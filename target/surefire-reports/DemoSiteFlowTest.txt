@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: DemoSiteFlowTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.021 s <<< FAILURE! -- in DemoSiteFlowTest
+DemoSiteFlowTest.testLoginFlow -- Time elapsed: 0.007 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The declared package "com.example" does not match the expected package ""
+
+	at DemoSiteFlowTest.<init>(DemoSiteFlowTest.java:1)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:490)
+	at java.base/java.util.Optional.orElseGet(Optional.java:369)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1541)
+
